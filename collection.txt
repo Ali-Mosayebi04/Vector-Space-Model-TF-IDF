@@ -1,0 +1,5 @@
+Information retrieval is the process of finding relevant information in large collections.
+Modern retrieval systems use ranking models such as TF-IDF or neural embeddings.
+A vector space model represents documents and queries as weighted term vectors.
+Indexing structures such as inverted indexes improve search efficiency.
+Machine learning improves ranking quality in information retrieval applications.
